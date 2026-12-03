@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty Products</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff5f7;
+  color: #492c36;
+}
+
+header {
+  background: white;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: #c45c80;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+nav a {
+  text-decoration: none;
+  color: #492c36;
+  margin: 10px;
+}
+
+.hero {
+  padding: 90px 8%;
+  background: #f8dce5;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 48px;
+  color: #a83e66;
+}
+
+.hero p {
+  margin: 20px;
+  font-size: 17px;
+}
+
+button {
+  background: #b84e75;
+  color: white;
+  border: none;
+  padding: 13px 28px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+section {
+  padding: 55px 7%;
+  text-align: center;
+}
+
+h2 {
+  color: #a83e66;
+  margin-bottom: 30px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #e8cbd5;
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+}
+
+.card h3 {
+  margin: 15px;
+}
+
+.card p {
+  margin-bottom: 15px;
+}
+
+footer {
+  background: #f3cbd9;
+  padding: 30px;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">BEAUTY GLOW</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Glow Like Never Before</h1>
+  <p>Discover beauty products that make you feel confident and beautiful.</p>
+  <button onclick="location.href='#products'">Shop Now</button>
+</div>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Explore our collection of beauty and skincare products.</p>
+</section>
+
+<section id="products">
+  <h2>Our Beauty Products</h2>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=400" alt="Lipstick">
+      <h3>Lipstick</h3>
+      <p>Beautiful shades for every occasion.</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400" alt="Skincare">
+      <h3>Face Serum</h3>
+      <p>Care for your glowing skin.</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=400" alt="Beauty Cream">
+      <h3>Face Cream</h3>
+      <p>Daily skincare essentials.</p>
+      <button>Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<footer id="contact">
+  <h2>LET YOUR BEAUTY SHINE</h2>
+  <p>Thank you for visiting our Beauty Products Website!</p>
+  <p>© 2026 Beauty Glow</p>
+</footer>
+
+</body>
+</html>
